@@ -1,1 +1,7 @@
-FROM devlikeapro/waha:latest
+FROM devlikeapro/waha:noweb
+
+ENV WHATSAPP_HOOK_EVENTS=session.status
+ENV WHATSAPP_DEFAULT_ENGINE=NOWEB
+ENV PORT=3000
+
+EXPOSE 3000
